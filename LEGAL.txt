@@ -1,0 +1,25 @@
+# Licencia
+Byakko es software libre con licencia Apache 2.0. Puedes usarlo, copiarlo, modificarlo y distribuirlo, también con fines comerciales. Si lo distribuyes, incluye la licencia y el archivo NOTICE, conserva los avisos de autoría e indica los archivos que cambiaste.
+
+# Sin garantía
+Byakko se entrega «tal cual», sin garantías de ningún tipo, ni expresas ni implícitas, en la medida en que la ley lo permita. Nadie garantiza que no tenga errores ni que sirva para un fin concreto.
+
+# Límite de responsabilidad
+En la medida en que la ley lo permita, los autores y colaboradores no responden por daños derivados de usar Byakko o de no poder usarlo: etiquetas mal impresas, pérdida de datos, producto rechazado, paradas de trabajo o sanciones, entre otros. Los textos completos son las secciones 7 y 8 de la licencia.
+
+# Tu responsabilidad
+Quien imprime responde por el contenido de sus etiquetas. Antes de usar un rótulo, comprueba el lote, el vencimiento, los códigos y los textos que exijan las normas de tu sector, e imprime y escanea una muestra. Las comprobaciones de Byakko ayudan, pero no sustituyen tu control de calidad ni certifican que se cumpla una norma. Si tu proceso exige programas validados, valida Byakko antes de usarlo.
+
+# Datos y privacidad
+Byakko no tiene cuentas, publicidad ni seguimiento, y no envía información a sus autores. Se conecta solo a lo que tú configures: impresoras, bases de datos y el lugar donde buscar versiones nuevas. En tu equipo guarda la configuración, el historial de impresión y los últimos 200 trabajos, con los datos que se imprimieron. Si contienen datos personales, protegerlos te corresponde a ti.
+
+# Marcas de otros
+Byakko es un proyecto independiente. No está afiliado a Zebra Technologies ni cuenta con su respaldo o patrocinio. Zebra, ZebraDesigner, ZDesigner y ZPL son marcas de su titular; Windows, Excel, Access y SQL Server lo son de Microsoft; Linux, de Linus Torvalds. Se mencionan solo para explicar con qué funciona Byakko. GS1 y los demás nombres pertenecen a sus titulares.
+
+# Software y fuentes de terceros
+Byakko incluye bibliotecas de código abierto y las fuentes Liberation y DejaVu. Cada una conserva su propia licencia, reunida en «Licencias de terceros». Las demás fuentes que elijas son las de tu equipo: comprueba que su licencia permita el uso que les das.
+
+# Reclamaciones
+Si crees que algo de Byakko vulnera un derecho tuyo, escribe a quien te lo entregó o publicó e indica qué contenido es y por qué, para revisarlo y, si corresponde, retirarlo.
+
+Este resumen no cambia la licencia. Si hay diferencias, vale el texto original en inglés de la licencia Apache 2.0.

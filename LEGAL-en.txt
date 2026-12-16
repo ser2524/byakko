@@ -1,0 +1,25 @@
+# License
+Byakko is free software under the Apache 2.0 license. You may use, copy, modify and distribute it, including for commercial purposes. If you distribute it, include the license and the NOTICE file, keep the authorship notices and state which files you changed.
+
+# No warranty
+Byakko is provided “as is”, without warranties of any kind, either express or implied, to the extent permitted by law. Nobody guarantees that it is free of errors or fit for a particular purpose.
+
+# Limitation of liability
+To the extent permitted by law, the authors and contributors are not liable for damages arising from using Byakko or being unable to use it: misprinted labels, data loss, rejected product, work stoppages or penalties, among others. The full texts are sections 7 and 8 of the license.
+
+# Your responsibility
+Whoever prints is responsible for the content of their labels. Before using a label, check the lot, the expiry date, the codes and the texts required by the rules of your industry, and print and scan a sample. Byakko's checks help, but they do not replace your quality control or certify compliance with any standard. If your process requires validated software, validate Byakko before using it.
+
+# Data and privacy
+Byakko has no accounts, advertising or tracking, and sends no information to its authors. It only connects to what you set up: printers, databases and the place to look for new versions. On your computer it stores the settings, the print history and the last 200 jobs, with the data that was printed. If they contain personal data, protecting it is up to you.
+
+# Trademarks
+Byakko is an independent project. It is not affiliated with, endorsed or sponsored by Zebra Technologies. Zebra, ZebraDesigner, ZDesigner and ZPL are trademarks of their owner; Windows, Excel, Access and SQL Server are trademarks of Microsoft; Linux, of Linus Torvalds. They are mentioned only to explain what Byakko works with. GS1 and all other names belong to their owners.
+
+# Third-party software and fonts
+Byakko includes open source libraries and the Liberation and DejaVu fonts. Each keeps its own license, collected in “Third-party licenses”. Any other fonts you choose are the ones on your computer: check that their license allows your use.
+
+# Claims
+If you believe something in Byakko infringes a right of yours, write to whoever gave it to you or published it, saying which content it is and why, so it can be reviewed and, where appropriate, removed.
+
+This summary does not change the license. If there is any difference, the original English text of the Apache 2.0 license prevails.
