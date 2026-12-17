@@ -31,6 +31,10 @@ The programs are not digitally signed, so Windows or your antivirus may show a w
 
 Byakko is in English and Spanish. To change the language, use **Help > Idioma / Language**. The manual opens with F1.
 
+### Feed the tiger 🐯
+
+Byakko is free. I'm Sergio Ospitia, and I build it from Latin America with the help of AI: the AI charges in dollars, and I get hungry. If it saved you some time, [buy me a coffee on Ko-fi](https://ko-fi.com/byakkolabels).
+
 ### Get notified of new versions
 
 In Byakko, open **Help > Check for updates…** and enter this address:
@@ -77,6 +81,10 @@ Los programas no tienen firma digital, así que Windows o el antivirus pueden mo
 - Imprime en ZPL, en cualquier impresora instalada o en un PDF.
 
 Byakko está en español e inglés. Para cambiar el idioma, usa **Ayuda > Idioma / Language**. El manual se abre con F1.
+
+### Dale de comer al tigre 🐯
+
+Byakko es gratis. Soy Sergio Ospitia y lo hago desde Latinoamérica con ayuda de IA: la IA cobra en dólares y a mí me da hambre. Si te ahorró tiempo, [invítame a un café en Ko-fi](https://ko-fi.com/byakkolabels).
 
 ### Recibir avisos de versiones nuevas
 
