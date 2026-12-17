@@ -11,10 +11,10 @@ En la medida en que la ley lo permita, los autores y colaboradores no responden 
 Quien imprime responde por el contenido de sus etiquetas. Antes de usar un rótulo, comprueba el lote, el vencimiento, los códigos y los textos que exijan las normas de tu sector, e imprime y escanea una muestra. Las comprobaciones de Byakko ayudan, pero no sustituyen tu control de calidad ni certifican que se cumpla una norma. Si tu proceso exige programas validados, valida Byakko antes de usarlo.
 
 # Datos y privacidad
-Byakko no tiene cuentas, publicidad ni seguimiento, y no envía información a sus autores. Se conecta solo a lo que tú configures: impresoras, bases de datos y el lugar donde buscar versiones nuevas. En tu equipo guarda la configuración, el historial de impresión y los últimos 200 trabajos, con los datos que se imprimieron. Si contienen datos personales, protegerlos te corresponde a ti.
+Byakko no tiene cuentas, publicidad ni seguimiento, y no envía información a sus autores. Se conecta solo a lo que tú configures: impresoras, bases de datos, hojas de Google y el lugar donde buscar versiones nuevas. En tu equipo guarda la configuración, el historial de impresión y los últimos 200 trabajos, con los datos que se imprimieron. Si contienen datos personales, protegerlos te corresponde a ti.
 
 # Marcas de otros
-Byakko es un proyecto independiente. No está afiliado a Zebra Technologies ni cuenta con su respaldo o patrocinio. Zebra, ZebraDesigner, ZDesigner y ZPL son marcas de su titular; Windows, Excel, Access y SQL Server lo son de Microsoft; Linux, de Linus Torvalds. Se mencionan solo para explicar con qué funciona Byakko. GS1 y los demás nombres pertenecen a sus titulares.
+Byakko es un proyecto independiente. No está afiliado a Zebra Technologies ni cuenta con su respaldo o patrocinio. Zebra, ZebraDesigner, ZDesigner y ZPL son marcas de su titular; Windows, Excel, Access y SQL Server lo son de Microsoft; Google Sheets, de Google; Linux, de Linus Torvalds. Se mencionan solo para explicar con qué funciona Byakko. GS1 y los demás nombres pertenecen a sus titulares.
 
 # Software y fuentes de terceros
 Byakko incluye bibliotecas de código abierto y las fuentes Liberation y DejaVu. Cada una conserva su propia licencia, reunida en «Licencias de terceros». Las demás fuentes que elijas son las de tu equipo: comprueba que su licencia permita el uso que les das.

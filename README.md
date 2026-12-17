@@ -23,7 +23,7 @@ The programs are not digitally signed, so Windows or your antivirus may show a w
 
 - Designs labels by dragging texts, codes, images and shapes.
 - Creates 16 types of code, including Code 128, EAN-13, QR, Data Matrix, PDF417 and GS1.
-- Reads Excel, CSV, SQLite, Access, SQL Server and other ODBC databases. It never changes your data.
+- Reads Excel, Google Sheets, CSV, SQLite, Access, SQL Server and other ODBC databases. It never changes your data.
 - Prints one label per record and shows rolls with several columns as they will come out.
 - Opens `.lbl` files from ZebraDesigner.
 - Checks lots and expiry dates before printing.
@@ -74,7 +74,7 @@ Los programas no tienen firma digital, así que Windows o el antivirus pueden mo
 
 - Diseña etiquetas arrastrando textos, códigos, imágenes y formas.
 - Crea 16 tipos de código, entre ellos Code 128, EAN-13, QR, Data Matrix, PDF417 y GS1.
-- Lee Excel, CSV, SQLite, Access, SQL Server y otras bases con ODBC. Nunca modifica tus datos.
+- Lee Excel, Google Sheets, CSV, SQLite, Access, SQL Server y otras bases con ODBC. Nunca modifica tus datos.
 - Imprime una etiqueta por registro y muestra los rollos de varias columnas como van a salir.
 - Abre archivos `.lbl` de ZebraDesigner.
 - Revisa lotes y vencimientos antes de imprimir.
